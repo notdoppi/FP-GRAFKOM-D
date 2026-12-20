@@ -316,8 +316,6 @@ namespace Pinball3D.Editor
             Color bgMid = new Color(0.1f, 0.14f, 0.25f);
             Color gridLine = new Color(0.14f, 0.35f, 0.55f);
             Color neonCyan = new Color(0.1f, 0.88f, 1f);
-            Color neonMagenta = new Color(1f, 0.22f, 0.68f);
-            Color neonGold = new Color(1f, 0.8f, 0.2f);
 
             for (int y = 0; y < h; y++)
             {
@@ -331,36 +329,6 @@ namespace Pinball3D.Editor
                     if (x % 64 < 2 || y % 64 < 2)
                     {
                         c = Color.Lerp(c, gridLine, 0.35f);
-                    }
-
-                    // Center starburst rings around playfield center (u=0.45, v=0.52)
-                    float dx = (u - 0.45f) * 1.0f;
-                    float dy = (v - 0.54f) * 1.4f;
-                    float dist = Mathf.Sqrt(dx * dx + dy * dy);
-                    if (Mathf.Abs(dist - 0.18f) < 0.008f || Mathf.Abs(dist - 0.30f) < 0.006f)
-                    {
-                        c = Color.Lerp(c, neonCyan, 0.75f);
-                    }
-
-                    // Chevron arrows pointing upward in center lane
-                    float cx = Mathf.Abs(u - 0.45f);
-                    for (int i = 0; i < 3; i++)
-                    {
-                        float arrowY = 0.26f + i * 0.07f;
-                        if (cx < 0.07f && Mathf.Abs((v - arrowY) + cx * 0.9f) < 0.012f)
-                        {
-                            c = Color.Lerp(c, neonGold, 0.85f);
-                        }
-                    }
-
-                    // Plunger lane neon stripe on right side (u ~ 0.86 to 0.95)
-                    if (u > 0.865f && u < 0.945f)
-                    {
-                        c = Color.Lerp(bgDark, new Color(0.14f, 0.1f, 0.22f), 0.7f);
-                        if (((y / 32) % 2 == 0) && Mathf.Abs(u - 0.905f) < 0.008f)
-                        {
-                            c = neonMagenta;
-                        }
                     }
 
                     // Border neon trim
