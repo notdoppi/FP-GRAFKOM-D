@@ -102,12 +102,12 @@ namespace Pinball3D.Editor
             GameObject backglass = CreateBox("BackglassMarquee", tableRoot.transform, new Vector3(0f, 3.0f, 9.25f), new Vector3(11.0f, 4.4f, 0.6f), woodMat, null);
             CreateBox("BackglassScreen", backglass.transform, new Vector3(0f, 0.1f, -0.32f), new Vector3(9.8f, 3.4f, 0.08f), backglassMat, null);
 
-            // Decorative Legs under cabinet (in world space so they stand vertically)
+            // Decorative Legs under cabinet (in world space so they stand vertically & level at y = -7.0)
             GameObject legsParent = new GameObject("CabinetLegs");
-            CreateBox("Leg_FL", legsParent.transform, new Vector3(-4.8f, -4.2f, -8.2f), new Vector3(0.55f, 5.5f, 0.55f), metalRailMat, null);
-            CreateBox("Leg_FR", legsParent.transform, new Vector3(4.8f, -4.2f, -8.2f), new Vector3(0.55f, 5.5f, 0.55f), metalRailMat, null);
-            CreateBox("Leg_BL", legsParent.transform, new Vector3(-4.8f, -2.6f, 8.2f), new Vector3(0.55f, 8.5f, 0.55f), metalRailMat, null);
-            CreateBox("Leg_BR", legsParent.transform, new Vector3(4.8f, -2.6f, 8.2f), new Vector3(0.55f, 8.5f, 0.55f), metalRailMat, null);
+            CreateBox("Leg_FL", legsParent.transform, new Vector3(-4.85f, -4.35f, -8.15f), new Vector3(0.55f, 5.3f, 0.55f), metalRailMat, null);
+            CreateBox("Leg_FR", legsParent.transform, new Vector3(4.85f, -4.35f, -8.15f), new Vector3(0.55f, 5.3f, 0.55f), metalRailMat, null);
+            CreateBox("Leg_BL", legsParent.transform, new Vector3(-4.85f, -2.9f, 8.0f), new Vector3(0.55f, 8.2f, 0.55f), metalRailMat, null);
+            CreateBox("Leg_BR", legsParent.transform, new Vector3(4.85f, -2.9f, 8.0f), new Vector3(0.55f, 8.2f, 0.55f), metalRailMat, null);
 
             // Plunger Lane Divider Wall (X = +3.95, Z from -8.7 to +5.1 -> length 13.8, center Z = -1.8)
             CreateBox("PlungerLaneDivider", tableRoot.transform, new Vector3(3.95f, 0.4f, -1.8f), new Vector3(0.25f, 0.85f, 13.8f), metalRailMat, wallPhysMat);

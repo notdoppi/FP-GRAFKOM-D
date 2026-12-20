@@ -101,10 +101,10 @@ namespace Pinball3D
 
                 case CameraMode.FollowBall:
                     Vector3 bPos = ballTarget != null ? ballTarget.position : focus;
-                    float clampedZ = Mathf.Clamp(bPos.z, -7.5f, 7.5f);
-                    float clampedX = Mathf.Clamp(bPos.x, -3.5f, 3.5f);
-                    desiredPos = new Vector3(clampedX * 0.45f, 11.5f + zoomOffset * 0.5f, clampedZ - 9.2f - zoomOffset * 0.4f);
-                    desiredLookAt = new Vector3(clampedX * 0.55f, bPos.y, clampedZ + 0.8f);
+                    float relZ = Mathf.Clamp(bPos.z - focus.z, -7.5f, 7.5f);
+                    float relX = Mathf.Clamp(bPos.x - focus.x, -3.5f, 3.5f);
+                    desiredPos = new Vector3(focus.x + relX * 0.45f, focus.y + 11.5f + zoomOffset * 0.5f, focus.z + relZ - 9.2f - zoomOffset * 0.4f);
+                    desiredLookAt = new Vector3(focus.x + relX * 0.55f, bPos.y, focus.z + relZ + 0.8f);
                     break;
 
                 case CameraMode.TopDown:
