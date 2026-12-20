@@ -1,13 +1,24 @@
-# Neon Pinball 3D — Unity 6 Project
+# FP-GRAFKOM-D — Neon Pinball 3D (Unity 6 + URP)
 
-Proyek game **3D Arcade Pinball** yang dibuat menggunakan **Unity 6 (`6000.6.8f1`)** sesuai seluruh spesifikasi Grafika Komputer & Kompleksitas Proyek.
+Proyek game **3D Arcade Pinball** yang dibuat menggunakan **Unity 6 (`6000.6.8f1`)** dengan **Universal Render Pipeline (URP `17.6.0`)** sesuai seluruh spesifikasi Grafika Komputer & Kompleksitas Proyek.
 
-## Cara Membuka & Menjalankan
-1. Buka **Unity Hub** → klik **Add** → pilih **Add project from disk**.
-2. Arahkan ke folder proyek ini (`Pinball3D_Unity`).
-3. Setelah Unity Editor terbuka, buka scene `Assets/Scenes/PinballMain.unity`.
-4. Tekan tombol **Play (▶)** di Unity Editor untuk langsung bermain!
-5. *(Opsional)* Jika ingin membangun ulang seluruh aset & scene secara otomatis, pilih menu **`Tools > Pinball 3D > Rebuild Complete Scene & Assets`**.
+## Prasyarat
+- **Unity Hub** terpasang di komputer.
+- **Unity Editor `6000.6.8f1`** (atau Unity 6.x yang kompatibel dengan URP).
+- Koneksi internet saat **pembukaan pertama** (untuk mengunduh paket Unity di `Packages/manifest.json`).
+
+## Cara Clone, Membuka & Menjalankan
+1. Clone repository ini:
+   ```bash
+   git clone <URL_REPOSITORY_GITHUB>
+   ```
+2. Buka **Unity Hub** → klik **Add** → pilih **Add project from disk**.
+3. Arahkan ke folder hasil clone repository ini.
+4. Klik proyeknya untuk membuka di **Unity Editor**.
+   > **Catatan Pembukaan Pertama:** Karena folder `Library/` dan cache lokal di-ignore lewat `.gitignore`, Unity akan otomatis mengunduh paket (`URP` & `uGUI`) dan membangun ulang folder `Library/` saat pertama kali dibuka (sekitar 1–3 menit). Ini sepenuhnya normal.
+5. Setelah Unity Editor terbuka, buka scene `Assets/Scenes/PinballMain.unity`.
+6. Tekan tombol **Play (▶)** di Unity Editor untuk langsung bermain!
+7. *(Opsional / Troubleshooting)* Jika dibuka di versi Unity sedikit berbeda atau ingin membangun ulang seluruh aset, URP pipeline, & scene secara otomatis, pilih menu **`Tools > Pinball 3D > Rebuild Complete Scene & Assets`**.
 
 ## Pemetaan Spesifikasi Tugas
 
@@ -22,7 +33,7 @@ Proyek game **3D Arcade Pinball** yang dibuat menggunakan **Unity 6 (`6000.6.8f1
   - Navigasi interaktif: **Klik Kanan + Drag** untuk memutar (orbit) kamera 3D, **Scroll Wheel** untuk zoom in/out.
 - **Material dan Tekstur**:
   - 4 tekstur PNG (`Assets/Textures/`): `PlayfieldTex.png`, `WoodCabinetTex.png`, `BumperCapTex.png`, `MetalBrushedTex.png`.
-  - 14 material (`.mat`) dengan properti metalik, smoothness, dan emissive neon + 2 Physics Material (`Assets/Materials/`).
+  - 14 material URP Lit (`.mat`) dengan properti metalik, smoothness, dan emissive neon + 3 Physics Material (`BallPhysics`, `WallPhysics`, `BumperPhysics`) di `Assets/Materials/`.
 - **Pencahayaan (Lighting)** (`LightingController.cs`):
   - **3 jenis pencahayaan**: *Directional Light* (bayangan lembut utama), *2 Spot Lights* (area bumper & flipper), dan *4 Point Lights* dinamis (pada tiap Pop Bumper & Bintang 3D yang menyala terang saat tersentuh bola).
   - Dapat beralih antara mode **Neon Arcade** dan **Studio Terang** (`L` atau tombol UI).
