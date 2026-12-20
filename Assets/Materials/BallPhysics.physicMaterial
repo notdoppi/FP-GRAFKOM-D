@@ -10,6 +10,6 @@ PhysicsMaterial:
   serializedVersion: 2
   m_DynamicFriction: 0.04
   m_StaticFriction: 0.04
-  m_Bounciness: 0.35
+  m_Bounciness: 0.1
   m_FrictionCombine: 2
   m_BounceCombine: 3

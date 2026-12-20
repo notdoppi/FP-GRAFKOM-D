@@ -9,8 +9,8 @@ namespace Pinball3D
     public class PlungerController : MonoBehaviour
     {
         [Header("Launch Settings")]
-        public float minLaunchForce = 16f;
-        public float maxLaunchForce = 34f;
+        public float minLaunchForce = 10f;
+        public float maxLaunchForce = 22f;
         public float chargeSpeed = 1.25f;
         public float maxPullDistance = 1.1f;
 

@@ -955,7 +955,7 @@ BoxCollider:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 217633803}
-  m_Material: {fileID: 13400000, guid: 304f3701efe15944f99bcbf473643113, type: 2}
+  m_Material: {fileID: 13400000, guid: 54b213f7297a6ca439cde44ecb5c9bd5, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -8656,8 +8656,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d86b5ccf61f05a644810f26dcff282ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pinball3D.PlungerController
-  minLaunchForce: 16
-  maxLaunchForce: 34
+  minLaunchForce: 10
+  maxLaunchForce: 22
   chargeSpeed: 1.25
   maxPullDistance: 1.1
   plungerRodVisual: {fileID: 1756530373}
@@ -12103,7 +12103,7 @@ BoxCollider:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1975876784}
-  m_Material: {fileID: 13400000, guid: 304f3701efe15944f99bcbf473643113, type: 2}
+  m_Material: {fileID: 13400000, guid: 54b213f7297a6ca439cde44ecb5c9bd5, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
